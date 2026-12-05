@@ -150,12 +150,6 @@ cd ../client
 npm run build
 ```
 
-## AI-assisted development
-
-GitHub Copilot and Claude assisted with code and architecture. The author reviewed the implementation and can explain the code and design decisions.
-
-All data is synthetic demo data inspired by the company's public website; it is not operational or production business data.
-
 ## Features not completed
 
 - Interactive map view
